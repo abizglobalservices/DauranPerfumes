@@ -2,7 +2,7 @@
 
 Static website for DAURAN PERFUMES. Scents That Linger.
 
-- Live: https://abizglobalservices.github.io/DauranPerfumes/?v=6
+- Live: https://abizglobalservices.github.io/DauranPerfumes/?v=7
 - Pages: 19 (Home, Collection, Story, Journal, Stockists, Contact, FAQ,
   Privacy, Terms, 6 collection detail pages, 4 journal articles) plus 404
 - Contact: WhatsApp 0331 9560605, Instagram @dauranperfumes,
