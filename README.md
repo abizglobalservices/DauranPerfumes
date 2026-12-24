@@ -3,7 +3,7 @@
 Static archival copy of the AUBADE perfume website, extracted from the Framer-published reference site for preservation and review. This appears to be a Framer template; see the licence note below.
 
 - Source URL: https://aubadee.framer.website/
-- Live copy: https://abizglobalservices.github.io/DauranPerfumes/?v=1
+- Live copy: https://abizglobalservices.github.io/DauranPerfumes/?v=2
 - Pages: 19 (Home, Collection, Story, Journal, Stockists, Contact, FAQ, Privacy, Terms, 6 collection detail pages, 4 journal articles) plus a 404 page
 
 ## Legal note
